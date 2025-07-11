@@ -481,6 +481,11 @@ and more.
   LayerZero that endangered billions of dollars. Before Zellic, we founded the
   #1 CTF (competitive hacking) team in the world.
 
+### Interoperability
+
+- **[Reactive Network](https://dev.reactive.network)**: Reactive Network is a fully on-chain, EVM-compatible, events-driven if-this-then-that network for decentralized automation of on-chain workflows through enabling reactivity between contracts deployed either on the same or different chains.
+
+
 ### NFTs
 
 - **[Anotherblock](https://anotherblock.io/)**: anotherblock is empowering the
