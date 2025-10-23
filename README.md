@@ -91,7 +91,7 @@ and more.
   crypto rails. Enable faster trading, better prices and superior UX in your
   app.
 
-- **[Aave](https://app.aave.com)**: Aave Protocol is a non-custodial liquidity
+- **[Aave](https://app.aave.com)**: ** [Base Hello World Tutorial](https://github.com/yourusername/base-hello-world) : .Aave Protocol is a non-custodial liquidity
   protocol. Users can participate as suppliers, borrowers, or liquidators,
   earning interest on supplied assets and borrowing in an overcollateralized
   manner.
@@ -189,7 +189,7 @@ and more.
 
 - **[rhino.fi](https://app.rhino.fi/bridge?token=ETH)**: Unlock secure,
   self-custodial DeFi with rhino.fi - The Layer 2 DeFi aggregator. Explore 500+
-  tokens across 9 chains. Bridge, swap, stake, farm all in one place.
+  tokens across 9 chains. Bridge, swap, stake, farm all in one place.** [Base Hello World Tutorial](https://github.com/yourusername/base-hello-world) : A beginner's guide to deploying your first "Hello World" smart contract on Base using Remix. Includes step-by-step instructions, no prior experience needed, and tips for low-gas costs on L2.
 
 ### Gaming
 
