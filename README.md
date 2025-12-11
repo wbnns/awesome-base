@@ -648,7 +648,7 @@ and more.
   self-custody wallet with 60M+ users. Supporting 70+ chains & 8M+ digital
   assets; you can manage crypto & NFTs, explore DeFi and connect to dApps safely
   & securely.
-
+- [Why Base App + Farcaster Drive Global Adoption](https://github.com/ukml/why-base-app-farcaster-global-expansion-base-chain) - 3,500-word strategic blueprint + grant proposal by ukml showing how Base App and Farcaster will onboard the next 100M users in India, Nigeria, Indonesia, Brazil, etc. 2025 Chainalysis data, regional case studies, socialFi metrics, and a ready-to-fund "Global Base Outreach Hub" project (1-5 ETH ask). Perfect for builders farming international rewards. (Dec 2025)
 ## Contributions
 
 If you have something you'd like to add, please open a pull request and ensure
