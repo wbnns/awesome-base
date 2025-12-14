@@ -96,6 +96,8 @@ and more.
   earning interest on supplied assets and borrowing in an overcollateralized
   manner.
 
+- **[Aerodrome Finance](https://aerodrome.finance/)**: Aerodrome Finance is a next-generation AMM designed to serve as Base's central liquidity hub, combining features from Uniswap V3 and Solidly.
+
 - **[Ankr](https://www.ankr.com/)**: Build on Web3 with a fast, reliable and
   distributed network of blockchain nodes.
 
