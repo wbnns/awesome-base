@@ -474,6 +474,8 @@ and more.
   and DAOs. Our mission to make the blockchain readable and accessible to
   everyone.
 
+- **[LUMEN World Computer](https://github.com/Lumen-Founder/lumen-base-mainnet)**: An on-chain verification & settlement kernel for AI Agents on Base. Supports EIP-712 intents and bonded execution.
+
 - **[Zellic](https://zellic.io/)**: Zellic is a blockchain security firm solving
   the most critical software assurance problems. Our audits prevent
   business-ending hacks. We have identified and eliminated critical
