@@ -91,7 +91,7 @@ and more.
   crypto rails. Enable faster trading, better prices and superior UX in your
   app.
 
-- **[Aave](https://app.aave.com)**: Aave Protocol is a non-custodial liquidity
+- **[Aave](https://app.aave.com)**: ** [Base Hello World Tutorial](https://github.com/yourusername/base-hello-world) : .Aave Protocol is a non-custodial liquidity
   protocol. Users can participate as suppliers, borrowers, or liquidators,
   earning interest on supplied assets and borrowing in an overcollateralized
   manner.
@@ -189,7 +189,7 @@ and more.
 
 - **[rhino.fi](https://app.rhino.fi/bridge?token=ETH)**: Unlock secure,
   self-custodial DeFi with rhino.fi - The Layer 2 DeFi aggregator. Explore 500+
-  tokens across 9 chains. Bridge, swap, stake, farm all in one place.
+  tokens across 9 chains. Bridge, swap, stake, farm all in one place.** [Base Hello World Tutorial](https://github.com/yourusername/base-hello-world) : A beginner's guide to deploying your first "Hello World" smart contract on Base using Remix. Includes step-by-step instructions, no prior experience needed, and tips for low-gas costs on L2.
 
 ### Gaming
 
@@ -648,7 +648,7 @@ and more.
   self-custody wallet with 60M+ users. Supporting 70+ chains & 8M+ digital
   assets; you can manage crypto & NFTs, explore DeFi and connect to dApps safely
   & securely.
-
+- [Why Base App + Farcaster Drive Global Adoption](https://github.com/ukml/why-base-app-farcaster-global-expansion-base-chain) - 3,500-word strategic blueprint + grant proposal by ukml showing how Base App and Farcaster will onboard the next 100M users in India, Nigeria, Indonesia, Brazil, etc. 2025 Chainalysis data, regional case studies, socialFi metrics, and a ready-to-fund "Global Base Outreach Hub" project (1-5 ETH ask). Perfect for builders farming international rewards. (Dec 2025)
 ## Contributions
 
 If you have something you'd like to add, please open a pull request and ensure
