@@ -298,10 +298,16 @@ and more.
   blockchain tools, including dedicated nodes, APIs, staking, liquid staking,
   MPC tech, and more.
 
-- **[Blocknative](https://blocknative.com)**: Blocknative’s Web3 Onboard
+- **[Blocknative](https://blocknative.com)**: Blocknative's Web3 Onboard
   is an open-source library that enables dapps to easily connect 40+ wallets,
   preview transactions, deliver real-time notifications, and more through a
   great developer UX.
+
+- **[BlockRun](https://blockrun.ai)**: BlockRun is a crypto-native AI gateway
+  that enables AI agents and wallets to access 31+ frontier LLMs (GPT-4, Claude,
+  Gemini, and more) via x402 USDC micropayments on Base. No API keys required -
+  agents pay directly with their wallets. OpenAI-compatible API with 0% markup
+  during beta.
 
 - **[Blockscout](https://www.blockscout.com/)**: Blockscout is a comprehensive
   open-source tool for viewing blockchain data, including transactions,
