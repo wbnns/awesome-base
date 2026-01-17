@@ -481,6 +481,11 @@ and more.
   LayerZero that endangered billions of dollars. Before Zellic, we founded the
   #1 CTF (competitive hacking) team in the world.
 
+- **[Zircuit](https://zircuit.com/)**: Zircuit is the first L2 that is natively
+  designed to be a shared security layer for all of Web3. Zircuit allows
+  developers and users to deploy and interact with contracts on any chain,
+  leveraging Zircuit's shared security.
+
 ### NFTs
 
 - **[Anotherblock](https://anotherblock.io/)**: anotherblock is empowering the
