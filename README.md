@@ -267,6 +267,19 @@ and more.
   world’s first and biggest web3 gaming guild where players can enrich
   themselves as they find their community, discover games and level up together.
 
+### Analytics
+
+- **[Dune Analytics](https://dune.com/)**: Query, visualize, and share data from
+  blockchain networks. Create dashboards and explore on-chain data with SQL.
+
+- **[Flipside Crypto](https://flipsidecrypto.xyz/)**: Blockchain data analytics
+  platform providing self-serve analytics, governance tools, and business
+  intelligence for Web3.
+
+- **[Nansen](https://www.nansen.ai)**: Blockchain analytics platform that
+  enriches onchain data with millions of wallet labels for investors and
+  researchers.
+
 ### Infrastructure
 
 - **[0xSplits](https://www.0xsplits.xyz/)**: Splits is a set of simple, modular
@@ -493,10 +506,6 @@ and more.
 - **[Alchemist](https://www.alchemist.wtf/)**: The Alchemist is a permissionless
   protocol for creating and managing self-repaying, autonomous debt positions.
   It uses yield farming to pay down debt and maintain collateral health.
-
-- **[Aura Finance](https://app.aura.finance/)**: Aura Finance is a protocol
-  built on Balancer that allows users to earn additional rewards on their
-  liquidity mining activities through boosted staking and reward claiming.
 
 - **[Aura Finance](https://app.aura.finance/)**: Aura Finance is a protocol
   built on Balancer that allows users to earn additional rewards on their
