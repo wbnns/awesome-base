@@ -481,6 +481,145 @@ and more.
   LayerZero that endangered billions of dollars. Before Zellic, we founded the
   #1 CTF (competitive hacking) team in the world.
 
+- **[Zircuit](https://zircuit.com/)**: Zircuit is the first L2 that is natively
+  designed to be a shared security layer for all of Web3. Zircuit allows
+  developers and users to deploy and interact with contracts on any chain,
+  leveraging Zircuit's shared security.
+
+- **[Alchemix](https://alchemix.fi/)**: Alchemix is a DeFi protocol that allows
+  users to mint synthetic tokens (alAssets) against their collateral. The
+  protocol uses yield farming to pay down debt automatically.
+
+- **[Alchemist](https://www.alchemist.wtf/)**: The Alchemist is a permissionless
+  protocol for creating and managing self-repaying, autonomous debt positions.
+  It uses yield farming to pay down debt and maintain collateral health.
+
+- **[Aura Finance](https://app.aura.finance/)**: Aura Finance is a protocol
+  built on Balancer that allows users to earn additional rewards on their
+  liquidity mining activities through boosted staking and reward claiming.
+
+- **[Aura Finance](https://app.aura.finance/)**: Aura Finance is a protocol
+  built on Balancer that allows users to earn additional rewards on their
+  liquidity mining activities through boosted staking and reward claiming.
+
+- **[Clip Finance](https://clip.finance/)**: Clip Finance is a decentralized
+  money market protocol that allows users to lend, borrow, and earn interest
+  with enhanced liquidity and capital efficiency.
+
+- **[Euler](https://www.euler.xyz/)**: Euler is a non-custodial protocol on Ethereum that allows users to lend and borrow almost any ERC20 token without collateral.
+
+- **[Exactly](https://exactly.finance/)**: Exactly is a decentralized protocol
+  that allows users to deposit crypto assets and borrow against their deposits
+  using fixed-rate, fixed-term loans.
+
+- **[Fluid](https://fluidity.money/)**: Fluid is a yield-generating protocol
+  that provides users with fluid tokens that automatically earn yield from
+  various DeFi protocols.
+
+- **[Gamma](https://gamma.xyz/)**: Gamma is a decentralized options protocol
+  that allows users to create, trade, and settle options on any ERC20 token.
+
+- **[Gearbox](https://gearbox.fi/)**: Gearbox is a generalized leverage protocol
+  that allows users to take leverage on various DeFi protocols without
+  liquidation risk.
+
+- **[Gnosis Safe](https://gnosis-safe.io/)**: Gnosis Safe is a multi-signature
+  wallet that allows secure management of digital assets on Ethereum and other
+  blockchains.
+
+- **[Hundred Finance](https://hundred.finance/)**: Hundred Finance is a
+  decentralized lending protocol that allows users to lend and borrow
+  cryptocurrencies with variable interest rates.
+
+- **[Indexed](https://indexed.finance/)**: Indexed Finance is a protocol for
+  creating and managing decentralized index funds on Ethereum.
+
+- **[Interest Protocol](https://interestprotocol.io/)**: Interest Protocol is a
+  decentralized stablecoin protocol that allows users to mint and burn stablecoins
+  backed by various collateral types.
+
+- **[Inverse Finance](https://www.inverse.finance/)**: Inverse Finance is a
+  decentralized protocol that allows users to create synthetic assets and
+  participate in decentralized finance activities.
+
+- **[Liquity](https://www.liquity.org/)**: Liquity is a decentralized borrowing
+  protocol that allows users to draw interest-free loans against Ether used as
+  collateral.
+
+- **[Maple Finance](https://www.maple.finance/)**: Maple Finance is a
+  decentralized corporate credit market that allows institutions to access
+  capital from the DeFi ecosystem.
+
+- **[Notional Finance](https://notional.finance/)**: Notional Finance is a
+  fixed-rate lending protocol that allows users to lend and borrow at fixed
+  interest rates.
+
+- **[OlympusDAO](https://www.olympusdao.finance/)**: OlympusDAO is a
+  decentralized reserve currency protocol that uses staking and bonding
+  mechanisms to maintain price stability.
+
+- **[Ondo Finance](https://ondo.finance/)**: Ondo Finance is a decentralized
+  investment platform that provides access to traditional finance products
+  through DeFi.
+
+- **[Perpetual Protocol](https://perp.com/)**: Perpetual Protocol is a
+  decentralized perpetual futures protocol that allows users to trade
+  cryptocurrencies with leverage.
+
+- **[Primitive](https://primitive.xyz/)**: Primitive is a decentralized options
+  protocol that allows users to create and trade options on Ethereum.
+
+- **[Rari Capital](https://app.rari.capital/fuse)**: Rari Capital is a
+  decentralized lending protocol that allows users to earn interest on their
+  crypto assets.
+
+- **[Rook](https://www.rook.fi/)**: Rook is a decentralized options protocol
+  that allows users to hedge their DeFi positions.
+
+- **[Scion Finance](https://scion.finance/)**: Scion Finance is a decentralized
+  investment platform that uses AI to optimize yield farming strategies.
+
+- **[Scream](https://scream.sh/)**: Scream is a decentralized lending protocol
+  that allows users to lend and borrow cryptocurrencies on various blockchains.
+
+- **[Silo Finance](https://app.silo.finance/)**: Silo Finance is a decentralized
+  lending protocol that allows users to create and manage isolated lending
+  markets.
+
+- **[Smardex](https://smardex.io/)**: Smardex is a decentralized exchange that
+  uses an automated market maker with dynamic fees to provide better liquidity.
+
+- **[Sturdy](https://app.sturdy.finance/)**: Sturdy is a decentralized lending
+  protocol that allows users to borrow against their NFT collateral.
+
+- **[Tokenlon](https://tokenlon.im/)**: Tokenlon is a decentralized exchange
+  aggregator that finds the best rates across multiple DEXs.
+
+- **[TrueFi](https://truefi.io/)**: TrueFi is a decentralized lending protocol
+  that uses credit scores to determine borrowing rates.
+
+- **[Vesta Finance](https://vesta.finance/)**: Vesta Finance is a decentralized
+  stablecoin protocol that allows users to mint and burn stablecoins backed
+  by various collateral types.
+
+- **[WePiggy](https://wepiggy.com/)**: WePiggy is a decentralized lending
+  protocol that allows users to lend and borrow cryptocurrencies with
+  interest.
+
+- **[Yearn Finance](https://yearn.finance/)**: Yearn Finance is a suite of
+  products in DeFi that provides lending aggregation, yield generation, and
+  insurance on the Ethereum blockchain.
+
+- **[Yield Protocol](https://yieldprotocol.com/)**: Yield Protocol is a
+  decentralized fixed-rate borrowing and lending protocol.
+
+- **[Yield Yak](https://yieldyak.com/)**: Yield Yak is a yield farming
+  aggregator that optimizes yield farming strategies across multiple protocols.
+
+- **[Yeti Finance](https://yeti.finance/)**: Yeti Finance is a decentralized
+  lending protocol that allows users to lend and borrow cryptocurrencies on
+  Avalanche.
+
 ### NFTs
 
 - **[Anotherblock](https://anotherblock.io/)**: anotherblock is empowering the
