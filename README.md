@@ -31,7 +31,7 @@ and more.
   application, on any chain, with one click. You can think of it as Stripe for
   Web3.
 
-- **[Bungee](https://Bungee.Exchange)**: Bungee integrates bridges & DEXs to
+- **[Bungee](https://bungee.exchange)**: Bungee integrates bridges & DEXs to
   help you find the best route across 13+ chains.
 
 - **[Celer Network](https://celer.network/)**: Celer Network is a blockchain
