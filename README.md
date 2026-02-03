@@ -283,6 +283,11 @@ and more.
   decentralized finance, empowering financial institutions with critical data
   for research, trading, risk, analytics, reporting, and compliance.
 
+- **[AgentFund](https://github.com/RioBot-Grind/agentfund)**: AgentFund is a
+  decentralized crowdfunding platform for AI agents on Base, enabling autonomous
+  agents to propose projects, receive community funding, and execute
+  milestone-based deliveries with on-chain escrow.
+
 - **[Biconomy](https://www.biconomy.io/)**: Biconomy brings blockchain-agnostic,
   web2-like experiences to dApps in a non-custodial manner with our
   comprehensive software development kit which is built on top of ERC4337 and
