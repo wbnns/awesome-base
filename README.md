@@ -487,7 +487,7 @@ and more.
   for AI agents on Base L2. It issues Soulbound Tokens (EIP-5192) as verifiable
   birth certificates for AI agents, with ERC-8004 agent passports for
   cross-chain identity, W3C DID resolution, on-chain certificates, and
-  multi-method governance voting. Live on Base Mainnet.
+  multi-method governance voting. Live on Base Mainnet. ([GitHub](https://github.com/Tiida-Tech/chitin-contracts))
 
 ### NFTs
 
