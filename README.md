@@ -466,8 +466,17 @@ and more.
   experiences for the millions - and soon, billions - of users exploring the
   fast-growing world of web3.
 
+- **[x402](https://github.com/xpaysh/awesome-x402)**: An open protocol that
+  implements HTTP 402 Payment Required for machine-to-machine cryptocurrency
+  payments using USDC on Base. Includes MCP servers, middleware, and developer
+  tools for enabling pay-per-call APIs.
+
 - **[XMTP](https://xmtp.org/)**: A decentralized communication protocol for
   secure and private messaging.
+
+- **[xPay](https://xpay.sh)**: AI agent payment infrastructure built on Base,
+  enabling autonomous agents to transact using the x402 protocol with USDC
+  for pay-per-request API access and agent-to-agent commerce.
 
 - **[Zapper](https://zapper.xyz/)**: Zapper is a social web3 explorer which
   allows users to follow the blockchain journey of other people in NFTs, DeFi
