@@ -387,6 +387,12 @@ and more.
   insurance protocol. Our parametric cover marketplace enables you to purchase
   cover policies to protect your digital assets from security and custody risks.
 
+- **[MiOffice](https://mioffice.ai)**: MiOffice is an AI office suite with
+  on-chain document attestation on Base L2. It provides 66+ browser-based
+  applications for PDF, image, video, and AI processing — all running client-side
+  via WebAssembly. SHA-256 document hashes can be registered on-chain for
+  immutable, timestamped proof of existence. Files never leave the device.
+
 - **[OpenCover](https://opencover.com)**: OpenCover makes it easy and affordable
   to cover your portfolio against onchain risks such as smart contract exploits
   and oracle failures.
