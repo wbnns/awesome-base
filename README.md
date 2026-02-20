@@ -369,6 +369,11 @@ and more.
 - **[Goldsky](https://goldsky.com/)**: Web3's Realtime Data Platform.
 
 - **[Helika](https://www.helika.io/)**: Helika is a full-stack blockchain
+
+- **[HTTPay](https://httpay.xyz)**: HTTPay is a pay-per-call API marketplace
+  built on Base. It offers fun crypto-themed endpoints like fortune cookies,
+  roasts, memecoin generators, and more — all payable in crypto with
+  micropayments.
   analytics company focusing on integrated onchain, off-chain and social data to
   provide gaming studios and brands with powerful self-serve analytics to help
   better understand users, increase engagement, improve retention and drive
