@@ -129,6 +129,11 @@ and more.
   gas fees with it's autocompounding feature. See the best yields that DeFi has
   to offer, set your crypto to work and let Harvest handle the rest!
 
+- **[LefCoin](https://lefcoin.com)**: LefCoin is a sentiment-indexed ERC-20
+  token on Base with an on-chain LOVE Index that amplifies holder rewards based
+  on global positivity. Featuring 11 registered charities and automatic charity
+  reward amplification.
+
 - **[Maverick Protocol](https://app.mav.xyz/pools)**: Maverick Protocol is
   eliminating inefficiency from DeFi by helping users put liquidity where it can
   do the most work. Backed by Founders Fund, Pantera Capital, Coinbase Ventures,
