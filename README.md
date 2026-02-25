@@ -407,6 +407,10 @@ and more.
   build times and offering enterprise-grade solutions to businesses of every
   size.
 
+- **[Ramaris](https://www.ramaris.app)**: On-chain wallet analytics and smart
+  money tracking for Base. Track wallets, analyze trading patterns, detect
+  accumulation clusters, and monitor sybil behavior with real-time swap alerts.
+
 - **[RedStone](https://redstone.finance/)**: RedStone offers flexible Data Feeds
   with <10s update time perfect for Lending, Perpetuals, Options, Derivatives
   and other sophisticated DeFi Apps. Securing hundreds of millions of USD on
