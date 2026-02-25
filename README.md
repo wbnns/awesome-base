@@ -481,6 +481,15 @@ and more.
   LayerZero that endangered billions of dollars. Before Zellic, we founded the
   #1 CTF (competitive hacking) team in the world.
 
+### Bots & Tools
+
+- **[NoxBaseBot](https://t.me/NoxBaseBot)**: A free Telegram bot for the Base
+  ecosystem that provides real-time token prices, gas tracking, whale alerts,
+  new token scanning, portfolio tracking, and DeFi analytics. Features 24+
+  commands including `/price`, `/gas`, `/whales`, `/scan`, `/gainers`,
+  `/losers`, and more. Open source at
+  [GitHub](https://github.com/dayi1000/NoxBaseBot).
+
 ### NFTs
 
 - **[Anotherblock](https://anotherblock.io/)**: anotherblock is empowering the
