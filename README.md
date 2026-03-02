@@ -278,6 +278,13 @@ and more.
   metadata exposure and leakage, allowing users to gain control of their
   interactions with the blockchain with a one-click user experience.
 
+- **[AiPayGent](https://aipaygent.xyz)**: AiPayGent is a pay-per-use AI agent API
+  offering 37 Claude-powered endpoints (research, write, code, analyze, translate,
+  summarize, SQL, pipeline chaining, and more). Agents pay in USDC on Base using
+  the x402 HTTP 402 payment protocol — no API keys or accounts required. Also
+  available as a remote MCP server.
+
+
 - **[Amberdata](https://amberdata.io)**: Amberdata delivers comprehensive
   digital asset data and insights into blockchain networks, crypto markets, and
   decentralized finance, empowering financial institutions with critical data
