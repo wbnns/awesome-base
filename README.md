@@ -267,6 +267,14 @@ and more.
   world’s first and biggest web3 gaming guild where players can enrich
   themselves as they find their community, discover games and level up together.
 
+### Social Impact
+
+- **[x402charity](https://x402charity.com)**: Open-source micro-donation server
+  powered by the x402 protocol. Any company can add automated USDC
+  micro-donations to their product — a trade, an API call, or a game move can
+  trigger a small donation to charity. Drop-in Express/Next.js middleware, CLI,
+  and Vercel-deployable server with a built-in dashboard.
+
 ### Infrastructure
 
 - **[0xSplits](https://www.0xsplits.xyz/)**: Splits is a set of simple, modular
