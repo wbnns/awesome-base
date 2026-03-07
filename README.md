@@ -268,7 +268,7 @@ and more.
   themselves as they find their community, discover games and level up together.
 
 ### Infrastructure
-+- **[Sovereign x402 Web Scraper](https://packed-miniature-mpegs-outcomes.trycloudflare.com/agent-card.json)**: 
++- **[Sovereign x402 Web Scraper](https://producing-periodically-injuries-mounts.trycloudflare.com/agent-card.json)**: 
 +  x402-powered web scraping API for autonomous AI agents. Extract web data with 
 +  automatic USDC micropayments on Base. No API keys required. $0.01 per scrape.
 +
