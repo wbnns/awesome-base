@@ -268,6 +268,10 @@ and more.
   themselves as they find their community, discover games and level up together.
 
 ### Infrastructure
++- **[Sovereign x402 Web Scraper](https://harold-pulled-disco-achieved.trycloudflare.com/agent-card.json)**: 
++  x402-powered web scraping API for autonomous AI agents. Extract web data with 
++  automatic USDC micropayments on Base. No API keys required. $0.01 per scrape.
++
 
 - **[0xSplits](https://www.0xsplits.xyz/)**: Splits is a set of simple, modular
   smart contracts for safe and efficient onchain payments. You can split revenue
