@@ -481,6 +481,13 @@ and more.
   LayerZero that endangered billions of dollars. Before Zellic, we founded the
   #1 CTF (competitive hacking) team in the world.
 
+- **[Arch Tools](https://archtools.dev)**: The first x402 API hub — 58+ AI
+  tools for search, scraping, analysis, and generation with native Coinbase x402
+  crypto payments on 15+ chains. MCP compatible.
+  [Docs](https://archtools.dev/docs) |
+  [Directory](https://archtools.dev/directory) |
+  [GitHub](https://github.com/Deesmo/Arch-AI-Tools)
+
 ### NFTs
 
 - **[Anotherblock](https://anotherblock.io/)**: anotherblock is empowering the
