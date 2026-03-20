@@ -96,6 +96,12 @@ and more.
   earning interest on supplied assets and borrowing in an overcollateralized
   manner.
 
+- **[Aegis](https://github.com/StanleytheGoat/aegis)**: Safety layer for
+  autonomous DeFi agents. MCP server that scans contracts against 165 exploit
+  patterns, simulates transactions on forked chains, and blocks honeypots.
+  Deployed on Base with AegisGateway and Uniswap v4 hook contracts.
+
+
 - **[Ankr](https://www.ankr.com/)**: Build on Web3 with a fast, reliable and
   distributed network of blockchain nodes.
 
