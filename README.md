@@ -260,6 +260,11 @@ and more.
   seize their remains, become the longest cat and slither up the leaderboard,
   scoring purr-ecious tokens!
 
+- **[Ultimate Dominion](https://ultimatedominion.com/)**: Ultimate Dominion is a
+  persistent dark fantasy browser RPG built entirely onchain using the MUD
+  framework. Turn-based combat, nine advanced classes, a player-driven
+  marketplace, and PvP where both players put gold on the line.
+
 - **[Words3](https://words3.xyz)**: Compete for ETH in a new crossword-style
   game... where every move is onchain!
 
