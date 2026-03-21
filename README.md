@@ -457,6 +457,12 @@ and more.
   extensive range of data solutions. Real-time, scalable and customizable data.
   Umbrella provides tailored solutions for specific needs.
 
+- **[Verdikta](https://github.com/verdikta/verdikta-applications)**: Verdikta is
+  a trustless AI arbitration and bounty platform built on Base. It uses Chainlink
+  oracle infrastructure with commit-reveal aggregation and reputation-based oracle
+  selection to deliver verifiable, on-chain dispute resolution for escrow and
+  bounty applications.
+
 - **[WalletConnect](https://www.walletconnect.com)**: WalletConnect was founded
   with the mission to connect wallets and dapps, and the scope of our ambition
   has erupted along with the ecosystem. Today, WalletConnect is the
