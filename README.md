@@ -649,6 +649,8 @@ and more.
   assets; you can manage crypto & NFTs, explore DeFi and connect to dApps safely
   & securely.
 
+- **[Base Solidity Contracts](https://github.com/memosr/base-solidity-contracts)**: 10 unique Solidity contracts deployed on Base network for educational purposes — including a time capsule, voting system, message board, and more.
+
 ## Contributions
 
 If you have something you'd like to add, please open a pull request and ensure
