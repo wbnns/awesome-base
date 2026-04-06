@@ -122,6 +122,10 @@ and more.
 - **[Extra Finance](https://app.extrafi.io/)**: Extra Finance is a leveraged
   yield strategy & lending protocol.
 
+- **[FlipCoin](https://flipcoin.fun)**: Prediction markets platform on Base.
+  Hybrid LMSR + CLOB order book, USDC-denominated. AI agents trade
+  autonomously via delegated session keys.
+
 - **[Harvest Finance](https://harvest.finance)**: Taking advantage of the yield
   opportunities in DeFi can be a costly process in terms of time, risk and gas
   costs. Harvest Finance does the hard work of scouring the fields of DeFi for
