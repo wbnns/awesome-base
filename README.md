@@ -649,6 +649,8 @@ and more.
   assets; you can manage crypto & NFTs, explore DeFi and connect to dApps safely
   & securely.
 
+
+- **[LearnAI — DeFi & Base L2 Course](https://www.uselearnai.com/blog/learn-defi-beginners-guide-2026)**: AI-powered interactive tutor for learning DeFi and L2 concepts including Base — covers bridging, dApps, yield, and getting started on Ethereum L2s
 ## Contributions
 
 If you have something you'd like to add, please open a pull request and ensure
