@@ -481,6 +481,14 @@ and more.
   LayerZero that endangered billions of dollars. Before Zellic, we founded the
   #1 CTF (competitive hacking) team in the world.
 
+### Security
+
+- **[Base Token Safety Scanner](https://base-token-scanner.onrender.com)**:
+  Base Token Safety Scanner is a free, open-source API that analyzes Base chain
+  ERC-20 tokens for rug pull risks, honeypots, ownership issues, and security
+  flags. Built for AI agents and DeFi traders who need programmatic token safety
+  checks.
+
 ### NFTs
 
 - **[Anotherblock](https://anotherblock.io/)**: anotherblock is empowering the
