@@ -274,6 +274,13 @@ and more.
   from NFT sales, recoup expenses, diversify an income stream, withhold taxes,
   and much more.
 
+- **[AlgoVoi](https://www.algovoi.co.uk/)**: Multi-chain x402 / MPP / AP2 payment
+  facilitator with USDC on Base (Alchemy-backed verification) as the primary EVM
+  settlement option. Also spans Algorand, VOI, Hedera, Stellar, Solana, and
+  Tempo on a single endpoint. Hosted checkout links, on-chain verification, and
+  agent payment challenges. Open-source MCP adapter + plugins for 17+ eCommerce
+  platforms. Live at api1.ilovechicken.co.uk.
+
 - **[1rpc](https://1rpc.io)**: 1RPC is a private RPC relay that eradicates
   metadata exposure and leakage, allowing users to gain control of their
   interactions with the blockchain with a one-click user experience.
