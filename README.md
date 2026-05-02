@@ -149,6 +149,13 @@ and more.
   blockchain that empowers developers to build global applications across all
   rollups. This is achieved securely by restaking $ETH through EigenLayer.
 
+- **[PaladinFi](https://paladinfi.com)**: Multi-aggregator swap router and
+  pre-trade trust verification for AI agents on Base. Returns ready-to-execute
+  calldata via 0x Settler routing with a 10bps integrated fee; the
+  `/v1/trust-check` endpoint screens addresses against OFAC SDN (refreshed
+  daily from U.S. Treasury XML), GoPlus token security, and Etherscan source
+  verification. MCP-native (Streamable-HTTP), non-custodial.
+
 - **[Panoptic](http://panoptic.xyz/)**: Panoptic re-imagines options to work
   onchain: options have no expiry and require no oracles, intermediaries,
   counterparties, or order books. The result is a permissionless,
