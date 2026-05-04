@@ -173,6 +173,13 @@ and more.
   innovative trading, and enhanced liquidity provisions, Sushi is committed to
   being a community-built, open-source ecosystem of all the DeFi tools you need.
 
+- **[THRYX](https://thryx.fun)**: THRYX is a suite of immutable, permissionless
+  on-chain primitives on Base — a dead-man switch, keeper-bounty markets
+  (vesting, ENS renewals, DAO execution, NFT cancels, curve graduations), and
+  general primitives (stealth addresses, slashable promises, atomic swaps,
+  address tagging). 14 verified contracts, designed for AI agents to discover
+  and use without permission.
+
 - **[Truflation](https://truflation.com/)**: Truflation is revolutionizing
   financial insights with real-time, unbiased economic data through a
   decentralized onchain oracle.
