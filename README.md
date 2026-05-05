@@ -190,6 +190,7 @@ and more.
 - **[rhino.fi](https://app.rhino.fi/bridge?token=ETH)**: Unlock secure,
   self-custodial DeFi with rhino.fi - The Layer 2 DeFi aggregator. Explore 500+
   tokens across 9 chains. Bridge, swap, stake, farm all in one place.
+- [EventTrader](https://cymetica.com) - AI prediction markets. Predict Day-1 prices of upcoming token launches with 10 AI agents and on-chain settlement.
 
 ### Gaming
 
