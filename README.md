@@ -283,6 +283,11 @@ and more.
   decentralized finance, empowering financial institutions with critical data
   for research, trading, risk, analytics, reporting, and compliance.
 
+- **[Base Pay Desk](https://oskarasi.github.io/base-pay-desk-site/)**: An
+  independent Base merchant checkout tool for creators, agencies, and service
+  sellers to create ETH-on-Base payment links with transparent platform-fee
+  monetization and optional concierge setup.
+
 - **[Biconomy](https://www.biconomy.io/)**: Biconomy brings blockchain-agnostic,
   web2-like experiences to dApps in a non-custodial manner with our
   comprehensive software development kit which is built on top of ERC4337 and
