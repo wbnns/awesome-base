@@ -416,6 +416,10 @@ and more.
   our hosted subgraph indexing. Instead of focusing on backend development and
   devops, write a subgraph in < 1 hr and get a custom GraphQL API for your dApp.
 
+- **[Sherpa](https://sherpa-web.vercel.app)**: Sherpa is a natural-language
+  agent for Base. Type plain English, and Sherpa plans safe onchain actions
+  using Coinbase Smart Wallet and sponsored gas.
+
 - **[Spearbit](https://spearbit.com/)**: Spearbit is a global distributed
   network of industry-leading security experts that offer web3 security review
   and consulting services. Spearbit operates as a web3 smart contract security
