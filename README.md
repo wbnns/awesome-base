@@ -335,7 +335,7 @@ and more.
   primitives for DeFi, NFTfi, and GameFi.
 
 - **[DPX](https://mcp.untitledfinancial.com)**: AI intelligence oracle and
-  cross-border settlement rail for AI agents. 10-layer Stability Oracle
+  cross-border settlement rail for AI agents. 10+ layer Stability Oracle
   synthesizes 32+ real-time signals (climate, macro, FX, ESG, supply chain)
   via x402 pay-per-call. USDC/EURC settlement on Base at 1.385% all-in.
   GENIUS Act + MiCA + Basel III compliant. MCP server: `npx @untitledfinancial/dpx-mcp`.
