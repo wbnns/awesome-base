@@ -334,6 +334,12 @@ and more.
   Fully customizable, unmet asset coverage 100% transparent. Enabling new
   primitives for DeFi, NFTfi, and GameFi.
 
+- **[DPX](https://mcp.untitledfinancial.com)**: AI intelligence oracle and
+  cross-border settlement rail for AI agents. 10+ layer Stability Oracle
+  synthesizes 32+ real-time signals (climate, macro, FX, ESG, supply chain)
+  via x402 pay-per-call. USDC/EURC settlement on Base at 1.385% all-in.
+  GENIUS Act + MiCA + Basel III compliant. MCP server: `npx @untitledfinancial/dpx-mcp`.
+
 - **[DeForm](https://deform.cc/)**: DeForm is the most beautiful and easiest to
   use web3 form builder. Get verified wallet addresses, onchain data lookups,
   Twitter/Discord/Telegram accounts, and talk to your community!
