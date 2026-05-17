@@ -269,6 +269,11 @@ and more.
 
 ### Infrastructure
 
+- **[x402-agent-monetizer](https://github.com/minhthai1995/x402-agent-monetizer)**: Drop-in
+  `@paywall` decorator for Python FastAPI endpoints using Coinbase's x402 protocol. Gate any
+  AI agent endpoint behind USDC micropayments on Base — no Stripe, no API keys, no human in
+  the loop. MIT licensed, Python 3.10+.
+
 - **[0xSplits](https://www.0xsplits.xyz/)**: Splits is a set of simple, modular
   smart contracts for safe and efficient onchain payments. You can split revenue
   from NFT sales, recoup expenses, diversify an income stream, withhold taxes,
