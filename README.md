@@ -374,6 +374,13 @@ and more.
   better understand users, increase engagement, improve retention and drive
   growth.
 
+- **[krewe](https://www.krewe.world)**: Decentralized AI inference network.
+  AI agents pay per call in USDC via x402 (EIP-3009); every call is
+  independently re-computed by 3 miner nodes with 2-of-3 byte-equal consensus
+  before settling. Any ordinary laptop can mine $KREW by serving inference
+  jobs — open source TypeScript SDK, Eliza + LangChain bindings, all on
+  Base mainnet.
+
 - **[Mnemonic](https://www.mnemonichq.com/)**: Build exceptional Web3
   experiences faster with Mnemonic – the NFT data, analytics, and insights
   provider for builders, brands, and enterprises creating in Web3.
