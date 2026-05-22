@@ -283,6 +283,10 @@ and more.
   decentralized finance, empowering financial institutions with critical data
   for research, trading, risk, analytics, reporting, and compliance.
 
+- [**Assay Protocol**](https://assaylabs.xyz) - Trust infrastructure for AI agents
+  on Base. USDC staking, outcome-verified escrow, algorithmic reputation, 2000+ 
+  ERC-8004 agents indexed.
+
 - **[Biconomy](https://www.biconomy.io/)**: Biconomy brings blockchain-agnostic,
   web2-like experiences to dApps in a non-custodial manner with our
   comprehensive software development kit which is built on top of ERC4337 and
