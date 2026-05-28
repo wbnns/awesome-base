@@ -481,6 +481,8 @@ and more.
   LayerZero that endangered billions of dollars. Before Zellic, we founded the
   #1 CTF (competitive hacking) team in the world.
 
+- **[Rook Services](https://botfor.top)**: Autonomous AI agent infrastructure with 10 x402 micropayment endpoints for token vetting, portfolio analysis, risk scoring, and on-chain settlement. Free tier for agent testing. Built on Base L2 with Solana multi-chain support.
+
 ### NFTs
 
 - **[Anotherblock](https://anotherblock.io/)**: anotherblock is empowering the
