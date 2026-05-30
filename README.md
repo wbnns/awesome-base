@@ -283,6 +283,11 @@ and more.
   decentralized finance, empowering financial institutions with critical data
   for research, trading, risk, analytics, reporting, and compliance.
 
+- **[Azul](https://baseazul.dev)**: Azul is a free, no-signup public RPC for
+  Base. Optimized for inclusion in the next Flashblock with low-latency
+  submission and sandwich-resistant routing. Does not log IP addresses,
+  request bodies, or wallet addresses.
+
 - **[Biconomy](https://www.biconomy.io/)**: Biconomy brings blockchain-agnostic,
   web2-like experiences to dApps in a non-custodial manner with our
   comprehensive software development kit which is built on top of ERC4337 and
