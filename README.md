@@ -481,6 +481,8 @@ and more.
   LayerZero that endangered billions of dollars. Before Zellic, we founded the
   #1 CTF (competitive hacking) team in the world.
 
+
+  - **[BasePay](https://github.com/osr21/basepay-dapp)**: Open-source USDC/EURC payment infrastructure on Base Mainnet. Four source-verified smart contracts covering payment routing with protocol fee, batch payments to up to 200 recipients, time-locked escrow, and recurring on-chain subscriptions — all with EIP-2612 permit for one-signature zero-approval flows. Includes a public gasless relay (EIP-3009), an npm package (`@basepay/contracts`), and Gelato automation support for subscription charging.
 ### NFTs
 
 - **[Anotherblock](https://anotherblock.io/)**: anotherblock is empowering the
