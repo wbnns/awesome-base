@@ -283,6 +283,11 @@ and more.
   decentralized finance, empowering financial institutions with critical data
   for research, trading, risk, analytics, reporting, and compliance.
 
+- **[b20crunch](https://github.com/wayzeek/b20crunch)**: Vanity address miner
+  for B20 tokens; finds the salt that spells a chosen word in the token
+  address, verifies it against the live factory, and deploys, in one open
+  source Rust CLI.
+
 - **[Biconomy](https://www.biconomy.io/)**: Biconomy brings blockchain-agnostic,
   web2-like experiences to dApps in a non-custodial manner with our
   comprehensive software development kit which is built on top of ERC4337 and
