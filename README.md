@@ -202,6 +202,11 @@ and more.
   Sentinel NFTs that was designed under advisement from Richard Garfield,
   creator of MAGIC: THE GATHERING.
 
+- **[Block Lottos](https://blocklottos.com/games)**: Block Lottos offers
+  wallet-signed lottery games on Base and Polygon, with public draw data,
+  OpenAPI docs, and agent-readable endpoints for jackpot, ticket, and ad
+  discovery.
+
 - **[ChainSafe Gaming](https://gaming.chainsafe.io/)**: We empower creators.
   From digital collectibles to in-game assets, incentive mechanisms, and
   everything in between, change how your players own, create, and get rewarded
