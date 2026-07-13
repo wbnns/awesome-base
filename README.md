@@ -354,6 +354,9 @@ and more.
   applications to manage digital asset operations and a complete development
   platform to build your business on the blockchain.
 
+- **[Formo](https://formo.so/)**: Analytics and attribution platform for web3,
+  with support for Base.
+
 - **[Flipside](https://flipsidecrypto.xyz/)**: Builders, investors an analysts
   can unlock Web3 success with Flipside's trusted blockchain data and expert
   insights. Grow with governance, acquisition tools, business intelligence and
