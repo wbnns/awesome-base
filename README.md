@@ -260,6 +260,11 @@ and more.
   seize their remains, become the longest cat and slither up the leaderboard,
   scoring purr-ecious tokens!
 
+- **[Ticket4Life](https://ticket4.life)**: Lifetime onchain lottery. Mint one
+  NFT ticket once and it plays in every weekly draw, forever — 13 winners every
+  Sunday via Pyth Entropy, prizes pushed straight to winners' wallets, every
+  draw verifiable onchain.
+
 - **[Words3](https://words3.xyz)**: Compete for ETH in a new crossword-style
   game... where every move is onchain!
 
