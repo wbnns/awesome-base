@@ -307,6 +307,11 @@ and more.
   open-source tool for viewing blockchain data, including transactions,
   addresses, and contracts. Plus, it offers easy-to-use APIs.
 
+- **[ByKaranteli](https://bykaranteli.com)**: ByKaranteli is a crypto
+  derivatives data terminal covering liquidation maps, funding, open interest
+  and options flow, exposed as a free public API, an MCP server, and
+  pay-per-call x402 endpoints settled in USDC on Base.
+
 - **[Chainlink](https://chain.link/)**: Chainlink is the industry-standard Web3
   services platform connecting the people, businesses, and data of today with
   the Web3 world of tomorrow.
