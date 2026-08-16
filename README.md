@@ -378,6 +378,10 @@ and more.
   experiences faster with Mnemonic – the NFT data, analytics, and insights
   provider for builders, brands, and enterprises creating in Web3.
 
+- **[M2M Sentinel](https://m2msentinel.com)**: Deterministic EVM bytecode
+  capability analysis, EIP-1967 proxy resolution, and preflight intelligence for
+  autonomous agents on Base.
+
 - **[Nansen](https://www.nansen.ai)**: Nansen is a blockchain analytics platform
   that enriches onchain data with millions of wallet labels. Crypto investors
   use Nansen to discover opportunities, perform due diligence and defend their
