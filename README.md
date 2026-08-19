@@ -570,6 +570,11 @@ and more.
   onboarding infrastructure provider, facilitating seamless transitions between
   traditional finance and crypto assets.
 
+- **[USDCtoFiat](https://usdctofiat.xyz)**: Sell Base USDC for money in Venmo,
+  Cash App, Revolut, PayPal, Zelle, Monzo, and Chime through non-custodial
+  ZKP2P contracts. Developers can add the same cash-out path with
+  `@usdctofiat/offramp`.
+
 ### Social
 
 - **[Blackbird](https://blackbird.xyz)**: Blackbird is a loyalty and membership
